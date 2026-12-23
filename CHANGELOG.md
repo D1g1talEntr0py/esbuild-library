@@ -5,12 +5,31 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.13](https://github.com/D1g1talEntr0py/esbuild-library/compare/v1.0.12...v1.0.13) - 2026-12-23
+
+
+### Bug Fixes
+
+* **deps:** upgrade dependencies to patch security advisories ([942bcca](https://github.com/D1g1talEntr0py/esbuild-library/commit/942bcca5b874f84a2f65ea23ab72608283340ea4))
+
+
+### Chores
+
+* **vscode:** enable the native TypeScript language service ([bb462ea](https://github.com/D1g1talEntr0py/esbuild-library/commit/bb462eae66c4c00e5788e3cd61f3f902af2a9d7b))
+
+
+
 ## [1.0.12](https://github.com/D1g1talEntr0py/esbuild-library/compare/v1.0.11...v1.0.12) - 2026-11-08
 
 
 ### Bug Fixes
 
 * **ci:** update Node.js version matrix to remove 22 ([2049f5e](https://github.com/D1g1talEntr0py/esbuild-library/commit/2049f5e75050b45bd852a45b54fb071d6b0f8100))
+
+
+### Chores
+
+* **release:** 1.0.12 [skip ci] ([eb62d23](https://github.com/D1g1talEntr0py/esbuild-library/commit/eb62d23a57f11efdb1870de4031479157401d8d5))
 
 
 
