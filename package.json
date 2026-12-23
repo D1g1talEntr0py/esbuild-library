@@ -21,7 +21,7 @@
   "engines": {
     "node": ">=24.11.1"
   },
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.30.1",
   "publishConfig": {
     "registry": "https://registry.npmjs.org",
     "access": "public"
@@ -48,20 +48,20 @@
   },
   "dependencies": {
     "@swc/cli": "^0.8.2",
-    "@swc/core": "^1.16.22",
+    "@swc/core": "^1.16.32",
     "esbuild": "^0.28.2",
-    "esbuild-plugin-swc-minify": "^2.2.2"
+    "esbuild-plugin-swc-minify": "^2.2.3"
   },
   "devDependencies": {
-    "@d1g1tal/tsbuild": "3.0.3",
+    "@d1g1tal/tsbuild": "4.0.3",
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.6",
-    "@typescript-eslint/eslint-plugin": "^8.72.1",
-    "@typescript/native": "npm:typescript@^7.0.2",
-    "eslint": "^10.14.0",
-    "eslint-plugin-jsdoc": "^65.4.5",
-    "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.72.1"
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-jsdoc": "^65.9.2",
+    "typescript": "^7.1.2",
+    "typescript-eslint": "^8.77.0",
+    "typescript6": "npm:@typescript/typescript6@^6.0.2"
   },
   "keywords": [
     "esbuild",
